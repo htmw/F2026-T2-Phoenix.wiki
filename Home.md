@@ -50,7 +50,7 @@ Improved **consistency**, **scalability**, and reduced **wasted spend** through 
       <img src="https://github.com/htmw/F2026-T2-Phoenix/raw/main/docs/wiki/team/dhwani-dobariya.jpg" width="200" height="250" alt="Dhwani Dobariya" /><br/>
       <b>Dhwani Dobariya</b><br/>
       (<a href="https://github.com/DhwaniDobariya">DhwaniDobariya</a>)<br/>
-      Team Leader / Documentation<br/>
+      Team Leader / Product Owner<br/>
       <a href="mailto:dd46109n@pace.edu">dd46109n@pace.edu</a>
     </td>
   </tr>
@@ -201,8 +201,8 @@ Agent Mesh follows an end-to-end modular-monolith pipeline:
 ### Sprint 0
 - [Watch deliverable Sprint 0 presentation video](https://www.youtube.com/watch?v=N24yQqrouek)
 - [Download deliverable Sprint 0 presentation video](https://drive.google.com/drive/folders/1GBdi5bs3_tnoIBh5kdQvxPU5Wdq4Zfyc)
-- [Deliverable presentation slide as PowerPoint](https://github.com/htmw/F2026-T2-Phoenix/blob/main/docs/sprints/AgentMesh_Sprint0_Presentation.pptx)
-- [Deliverable presentation slide as PDF](https://github.com/htmw/F2026-T2-Phoenix/blob/main/docs/sprints/AgentMesh_Sprint0_Presentation.pdf)
+- [Deliverable presentation slide as PowerPoint](https://github.com/htmw/F2026-T2-Phoenix/blob/main/docs/sprints/AgentMesh_Sprint0_Presentation_final.pptx)
+- [Deliverable presentation slide as PDF](https://github.com/htmw/F2026-T2-Phoenix/blob/main/docs/sprints/AgentMesh_Sprint0_Presentation_final.pdf)
 
 ## Sprint Burndown Charts and Completed Tasks
 
