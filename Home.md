@@ -177,4 +177,69 @@ Agent Mesh follows an end-to-end modular-monolith pipeline:
   <img height="48" src="https://cdn.jsdelivr.net/npm/simple-icons@11.15.0/icons/prettier.svg" alt="Prettier" />
 </p>
 ---
+# Course Deliverables — Sprint 0
+ 
+## Presentations (Sprint Reviews)
+ 
+### Sprint 0
+- Sprint notes: [universal-office-sprint-0.md](https://github.com/Soumen2581/Capstone-Project/blob/master/docs/sprints/universal-office-sprint-0.md)
+- Presentation video / slides (PDF & PPT) — *to be added*
+## Sprint Burndown Charts and Completed Tasks
+ 
+### Sprint 0
+- Sprint plan & completed scope: [universal-office-sprint-0.md](https://github.com/Soumen2581/Capstone-Project/blob/master/docs/sprints/universal-office-sprint-0.md)
+- Product backlog: [product-backlog.md](https://github.com/Soumen2581/Capstone-Project/blob/master/docs/agile/product-backlog.md)
+- Sprint plan overview: [sprint-plan.md](https://github.com/Soumen2581/Capstone-Project/blob/master/docs/agile/sprint-plan.md)
+- Burndown chart image — *to be added*
+## Retrospectives
+ 
+### Sprint 0
+- Written retrospective: [sprint-0.md](https://github.com/Soumen2581/Capstone-Project/blob/master/docs/agile/retrospectives/sprint-0.md)
+- Retrospective video — *to be added*
+## Team Working Agreement
+- Working agreement: [team-working-agreement.md](https://github.com/Soumen2581/Capstone-Project/blob/master/docs/agile/team-working-agreement.md)
+- Signed PDF / Word copies — *to be added*
+## Diagrams
+- Architecture write-up: [docs/architecture.md](https://github.com/Soumen2581/Capstone-Project/blob/master/docs/architecture.md)
+- Conceptual / sequence / class diagram images — *to be added*
+## Additional Project Artifacts
+ 
+### Product Personas
+ 
+**Persona 1 — Priya (Software Engineering Lead)**  
+**Goal:** Wants a single pipeline that runs security review, code fixes, and tests automatically before merge.  
+**Frustration:** Manually chaining separate AI tools for security, coding, and testing is slow and error-prone.
+ 
+**Persona 2 — Daniel (Data Analyst)**  
+**Goal:** Needs multi-step analysis — cleaning, analysis, and reporting — done from one plain-language request.  
+**Frustration:** General chat models lose track of steps and can't hand structured data cleanly between stages.
+ 
+**Persona 3 — Aisha (Technical Product Manager)**  
+**Goal:** Wants visibility into which AI capability ran, why, and what it cost, for every workflow.  
+**Frustration:** Black-box chatbot answers make it impossible to audit cost, latency, or decision quality.
+ 
+### User Stories
+- Product backlog / user stories: [product-backlog.md](https://github.com/Soumen2581/Capstone-Project/blob/master/docs/agile/product-backlog.md)
+### Acceptance Criteria & Definition of Done
+- [definition-of-done.md](https://github.com/Soumen2581/Capstone-Project/blob/master/docs/agile/definition-of-done.md)
+### Application Test Cases
+- Workflow test matrix: [workflow-test-matrix.md](https://github.com/Soumen2581/Capstone-Project/blob/master/docs/agile/workflow-test-matrix.md)
+## Source Code (Sprint 0)
+ 
+- [Frontend](https://github.com/Soumen2581/Capstone-Project/tree/master/frontend)
+- [Backend](https://github.com/Soumen2581/Capstone-Project/tree/master/backend)
+- [Docs / ADRs / Agile](https://github.com/Soumen2581/Capstone-Project/tree/master/docs)
+- **Monorepo:** [https://github.com/Soumen2581/Capstone-Project](https://github.com/Soumen2581/Capstone-Project)
+```bash
+git clone https://github.com/Soumen2581/Capstone-Project.git
+cd Capstone-Project
+cp .env.example .env
+docker compose up --build
+```
+ 
+| URL | What |
+|-----|------|
+| http://localhost:3000 | Product site |
+| http://localhost:3000/office | Operator workspace |
+| http://localhost:8000/docs | API docs |
  
