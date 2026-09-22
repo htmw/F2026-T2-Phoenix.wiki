@@ -199,8 +199,7 @@ Agent Mesh follows an end-to-end modular-monolith pipeline:
 ## Presentations (Sprint Reviews)
 
 ### Sprint 0
-- Sprint notes: [universal-office-sprint-0.md](https://github.com/htmw/F2026-T2-Phoenix/blob/main/docs/sprints/universal-office-sprint-0.md)
-- Watch Sprint 0 Presentation (YouTube): [https://www.youtube.com/watch?v=N24yQqrouek](https://www.youtube.com/watch?v=N24yQqrouek)
+[Sprint 0 Presentation](https://www.youtube.com/watch?v=N24yQqrouek)
 - Sprint 0 videos (Google Drive folder): [https://drive.google.com/drive/folders/1GBdi5bs3_tnoIBh5kdQvxPU5Wdq4Zfyc](https://drive.google.com/drive/folders/1GBdi5bs3_tnoIBh5kdQvxPU5Wdq4Zfyc)
 
 ## Completed Tasks
