@@ -188,7 +188,7 @@ Agent Mesh follows an end-to-end modular-monolith pipeline:
  
 ### Sprint 0
 - Sprint plan & completed scope: [universal-office-sprint-0.md](https://github.com/Soumen2581/Capstone-Project/blob/master/docs/sprints/universal-office-sprint-0.md)
-- Sprint 0 completed tasks : <img width="1600" height="600" alt="WhatsApp Image 2026-09-21 at 9 46 15 PM" src="https://github.com/user-attachments/assets/9939a1a8-c073-49e3-830c-d2eee67b7576" />
+- Sprint 0 completed tasks : <img width="2000" height="600" alt="WhatsApp Image 2026-09-21 at 9 46 15 PM" src="https://github.com/user-attachments/assets/9939a1a8-c073-49e3-830c-d2eee67b7576" />
 
 - Product backlog: [product-backlog.md](https://github.com/Soumen2581/Capstone-Project/blob/master/docs/agile/product-backlog.md)
 - Sprint plan overview: [sprint-plan.md](https://github.com/Soumen2581/Capstone-Project/blob/master/docs/agile/sprint-plan.md)
