@@ -254,7 +254,7 @@ cp .env.example .env
 docker compose up --build
 ```
 
-| URL | leads to |
+| URL | Leads To |
 |-----|------|
 | http://localhost:3000 | Product site |
 | http://localhost:3000/office | Operator workspace |
