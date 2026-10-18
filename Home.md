@@ -39,7 +39,7 @@ Improved **consistency**, **scalability**, and reduced **wasted spend** through 
 <table>
   <tr>
     <td align="center" colspan="3">
-      <img src="https://github.com/htmw/F2026-T2-Phoenix/raw/main/docs/wiki/team/henry-wong.jpg" width="200" height="250" alt="Henry Wong" /><br/>
+      <img src="https://github.com/Soumen2581/Capstone-Project/raw/master/docs/wiki/team/henry-wong.jpg" width="200" height="250" alt="Henry Wong" /><br/>
       <b>Henry Wong</b><br/>
       (<a href="mailto:hwong@pace.edu">hwong@pace.edu</a>)<br/>
       AI/ML Advisor
@@ -47,30 +47,30 @@ Improved **consistency**, **scalability**, and reduced **wasted spend** through 
   </tr>
   <tr>
     <td align="center" colspan="3">
-      <img src="https://github.com/htmw/F2026-T2-Phoenix/raw/main/docs/wiki/team/dhwani-dobariya.jpg" width="200" height="250" alt="Dhwani Dobariya" /><br/>
+      <img src="https://github.com/Soumen2581/Capstone-Project/raw/master/docs/wiki/team/dhwani-dobariya.jpg" width="200" height="250" alt="Dhwani Dobariya" /><br/>
       <b>Dhwani Dobariya</b><br/>
       (<a href="https://github.com/DhwaniDobariya">DhwaniDobariya</a>)<br/>
-      Team Leader / Frontend Engineer <br/>
+      Team Leader / Product Owner<br/>
       <a href="mailto:dd46109n@pace.edu">dd46109n@pace.edu</a>
     </td>
   </tr>
   <tr>
     <td align="center" width="33%">
-      <img src="https://github.com/htmw/F2026-T2-Phoenix/raw/main/docs/wiki/team/aniruddha-rath.jpg" width="200" height="250" alt="Aniruddha Rath" /><br/>
+      <img src="https://github.com/Soumen2581/Capstone-Project/raw/master/docs/wiki/team/aniruddha-rath.jpg" width="200" height="250" alt="Aniruddha Rath" /><br/>
       <b>Aniruddha Rath</b><br/>
       (<a href="https://github.com/AniRath020697">AniRath020697</a>)<br/>
-      Frontend Engineer<br/>
+      Backend Engineer<br/>
       <a href="mailto:ar35067n@pace.edu">ar35067n@pace.edu</a>
     </td>
     <td align="center" width="33%">
-      <img src="https://github.com/htmw/F2026-T2-Phoenix/raw/main/docs/wiki/team/puneet-tulsiani.jpg" width="200" height="250" alt="Puneet Tulsiani" /><br/>
+      <img src="https://github.com/Soumen2581/Capstone-Project/raw/master/docs/wiki/team/puneet-tulsiani.jpg" width="200" height="250" alt="Puneet Tulsiani" /><br/>
       <b>Puneet Tulsiani</b><br/>
       (<a href="https://github.com/puneett12">puneett12</a>)<br/>
-      Backend Engineer<br/>
+      Frontend Engineer<br/>
       <a href="mailto:pt00057n@pace.edu">pt00057n@pace.edu</a>
     </td>
     <td align="center" width="33%">
-      <img src="https://github.com/htmw/F2026-T2-Phoenix/raw/main/docs/wiki/team/soumen-nageshkar.jpg" width="200" height="250" alt="Soumen Nageshkar" /><br/>
+      <img src="https://github.com/Soumen2581/Capstone-Project/raw/master/docs/wiki/team/soumen-nageshkar.jpg" width="200" height="250" alt="Soumen Nageshkar" /><br/>
       <b>Soumen Nageshkar</b><br/>
       (<a href="https://github.com/Soumen2581">Soumen2581</a>)<br/>
       Full-Stack / Platform Engineer<br/>
@@ -79,24 +79,24 @@ Improved **consistency**, **scalability**, and reduced **wasted spend** through 
   </tr>
   <tr>
     <td align="center" width="33%">
-      <img src="https://github.com/htmw/F2026-T2-Phoenix/raw/main/docs/wiki/team/sutej-kulkarni.jpg" width="200" height="250" alt="Sutej Kulkarni" /><br/>
+      <img src="https://github.com/Soumen2581/Capstone-Project/raw/master/docs/wiki/team/sutej-kulkarni.jpg" width="200" height="250" alt="Sutej Kulkarni" /><br/>
       <b>Sutej Kulkarni</b><br/>
       (<a href="https://github.com/Sutej12">Sutej12</a>)<br/>
-      A.I. Engineer<br/>
+      DevOps / Infrastructure Engineer<br/>
       <a href="mailto:sk85676n@pace.edu">sk85676n@pace.edu</a>
     </td>
     <td align="center" width="33%">
-      <img src="https://github.com/htmw/F2026-T2-Phoenix/raw/main/docs/wiki/team/gurjot-singh.jpg" width="200" height="250" alt="Gurjot Singh" /><br/>
+      <img src="https://github.com/Soumen2581/Capstone-Project/raw/master/docs/wiki/team/gurjot-singh.jpg" width="200" height="250" alt="Gurjot Singh" /><br/>
       <b>Gurjot Singh</b><br/>
       (<a href="https://github.com/gurjotsingh01">gurjotsingh01</a>)<br/>
-      QA / Scrum Master <br/>
+      QA / Test Engineer<br/>
       <a href="mailto:gs37994n@pace.edu">gs37994n@pace.edu</a>
     </td>
     <td align="center" width="33%">
-      <img src="https://github.com/htmw/F2026-T2-Phoenix/raw/main/docs/wiki/team/om-jadhav.jpg" width="200" height="250" alt="Om Jadhav" /><br/>
+      <img src="https://github.com/Soumen2581/Capstone-Project/raw/master/docs/wiki/team/om-jadhav.jpg" width="200" height="250" alt="Om Jadhav" /><br/>
       <b>Om Jadhav</b><br/>
       (<a href="https://github.com/jadhavom37">jadhavom37</a>)<br/>
-      Full-Stack Engineer <br/>
+      Documentation & Agile Lead<br/>
       <a href="mailto:oj82545n@pace.edu">oj82545n@pace.edu</a>
     </td>
   </tr>
@@ -204,7 +204,10 @@ Agent Mesh follows an end-to-end modular-monolith pipeline:
 - [Deliverable presentation slide as PowerPoint](https://github.com/htmw/F2026-T2-Phoenix/blob/main/docs/sprints/AgentMesh_Sprint0_Presentation_final.pptx)
 - [Deliverable presentation slide as PDF](https://github.com/htmw/F2026-T2-Phoenix/blob/main/docs/sprints/AgentMesh_Sprint0_Presentation_final.pdf)
 
+## Sprint Burndown Charts and Completed Tasks
 
+### Sprint 0
+- Team Working Agreement (signed PDF): [Teamwork_Agreement_Team2_Phoenix.pdf](https://github.com/htmw/F2026-T2-Phoenix/blob/main/docs/agile/Teamwork_Agreement_Team2_Phoenix.pdf)
 - Completed tasks (SCRUM board):
 
 <p align="center">
@@ -228,17 +231,28 @@ Agent Mesh follows an end-to-end modular-monolith pipeline:
 
 From Sprint 0 — *Who we're building Agent Mesh for*:
 
-**Priya — Software Engineering Lead**  
-**Goal:** A single pipeline that runs security review, code fixes, and tests automatically before merge.  
-**Frustration:** Manually chaining separate AI tools for security, coding, and testing is slow and error-prone.
-
-**Daniel — Data Analyst**  
-**Goal:** Multi-step analysis — cleaning, analysis, and reporting — done from one plain-language request.  
-**Frustration:** General chat models lose track of steps and can't hand structured data cleanly between stages.
-
-**Aisha — Technical Product Manager**  
-**Goal:** Visibility into which AI capability ran, why, and what it cost, for every workflow.  
-**Frustration:** Black-box chatbot answers make it impossible to audit cost, latency, or decision quality.
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <img src="https://github.com/Soumen2581/Capstone-Project/raw/master/docs/wiki/personas/persona-priya.jpg" width="200" height="260" alt="Priya, Software Engineering Lead" /><br/>
+      <b>Priya — Software Engineering Lead</b><br/>
+      <b>Goal:</b> A single pipeline that runs security review, code fixes, and tests automatically before merge.<br/>
+      <b>Frustration:</b> Manually chaining separate AI tools for security, coding, and testing is slow and error-prone.
+    </td>
+    <td align="center" width="33%">
+      <img src="https://github.com/Soumen2581/Capstone-Project/raw/master/docs/wiki/personas/persona-daniel.jpg" width="200" height="260" alt="Daniel, Data Analyst" /><br/>
+      <b>Daniel — Data Analyst</b><br/>
+      <b>Goal:</b> Multi-step analysis — cleaning, analysis, and reporting — done from one plain-language request.<br/>
+      <b>Frustration:</b> General chat models lose track of steps and can't hand structured data cleanly between stages.
+    </td>
+    <td align="center" width="33%">
+      <img src="https://github.com/Soumen2581/Capstone-Project/raw/master/docs/wiki/personas/persona-aisha.jpg" width="200" height="260" alt="Aisha, Technical Product Manager" /><br/>
+      <b>Aisha — Technical Product Manager</b><br/>
+      <b>Goal:</b> Visibility into which AI capability ran, why, and what it cost, for every workflow.<br/>
+      <b>Frustration:</b> Black-box chatbot answers make it impossible to audit cost, latency, or decision quality.
+    </td>
+  </tr>
+</table>
 
 ## Source Code (Sprint 0)
 
@@ -254,7 +268,7 @@ cp .env.example .env
 docker compose up --build
 ```
 
-| URL | Leads To |
+| URL | What |
 |-----|------|
 | http://localhost:3000 | Product site |
 | http://localhost:3000/office | Operator workspace |
