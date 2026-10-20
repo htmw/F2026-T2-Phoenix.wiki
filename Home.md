@@ -1,4 +1,4 @@
-Agent Mesh
+##Agent Mesh
 
 <div align="center">
   <img width="320" alt="Agent Mesh" src="https://github.com/htmw/F2026-T2-Phoenix/raw/main/frontend/public/brand/agent-mesh-logo.png" />
