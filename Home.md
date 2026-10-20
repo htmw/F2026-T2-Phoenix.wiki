@@ -201,6 +201,7 @@ Agent Mesh follows an end-to-end modular-monolith pipeline:
 ### Sprint 0
 - 0a) [Watch deliverable Sprint 0 presentation video](https://www.youtube.com/watch?v=N24yQqrouek) | [Download deliverable Sprint 0 presentation video](https://github.com/htmw/F2026-T2-Phoenix/blob/main/docs/sprints/AgentMesh_Sprint0_Presentation.mp4)
 - 0b) [Deliverable presentation slide as PowerPoint](https://github.com/htmw/F2026-T2-Phoenix/blob/main/docs/sprints/AgentMesh_Sprint0_Presentation_final.pptx) | [Deliverable presentation slide as PDF](https://github.com/htmw/F2026-T2-Phoenix/blob/main/docs/sprints/AgentMesh_Sprint0_Presentation_final.pdf)
+- 0c) Source Code(Sprint 0) : [Frontend](https://github.com/htmw/F2026-T2-Phoenix/tree/main/frontend) | [Backend](https://github.com/htmw/F2026-T2-Phoenix/tree/main/backend)
 
 ### Sprint 1
 
@@ -262,11 +263,7 @@ From Sprint 0 — *Who we're building Agent Mesh for*:
 #### Sprint 1
 - [View Test Cases as PDF](https://github.com/htmw/F2026-T2-Phoenix/blob/main/docs/agile/test-cases/AgentMesh_Sprint1_TestCases.pdf) | [Download as Excel Workbook](https://github.com/htmw/F2026-T2-Phoenix/blob/main/docs/agile/test-cases/AgentMesh_Sprint1_TestCases.xlsx)
 
-## Source Code (Sprint 0)
 
-- [Frontend](https://github.com/htmw/F2026-T2-Phoenix/tree/main/frontend)
-- [Backend](https://github.com/htmw/F2026-T2-Phoenix/tree/main/backend)
-- [Docs / ADRs / Agile](https://github.com/htmw/F2026-T2-Phoenix/tree/main/docs)
 - **Monorepo:** [https://github.com/htmw/F2026-T2-Phoenix](https://github.com/htmw/F2026-T2-Phoenix)
 
 ```bash
