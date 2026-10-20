@@ -216,8 +216,7 @@ Agent Mesh follows an end-to-end modular-monolith pipeline:
 - [Sprint 0 Completed Tasks](https://github.com/htmw/F2026-T2-Phoenix/blob/main/docs/wiki/sprints/sprint-0-completed-tasks.jpg)
 
 ### Sprint 1
-- [Sprint 1 Burndown Chart](https://github.com/Soumen2581/Capstone-Project/blob/master/docs/wiki/sprints/sprint-1-burndown.png) | [Sprint 1 Completed Tasks](https://github.com/Soumen2581/Capstone-Project/blob/master/docs/wiki/sprints/sprint-1-completed-tasks.png) 
-
+- [Sprint 1 Burndown Chart](https://github.com/htmw/F2026-T2-Phoenix/blob/main/docs/wiki/sprints/sprint-1-burndown.png) | [Sprint 1 Completed Tasks](https://github.com/htmw/F2026-T2-Phoenix/blob/main/docs/wiki/sprints/sprint-1-completed-tasks.png)
 ## Sprint Planning
 
 - [Watch Sprint 1 Planning Video](https://www.youtube.com/watch?v=9tktC_Bq3pc) | [Download mp4 File](https://github.com/Soumen2581/Capstone-Project/releases/download/sprint-1/AgentMesh_Sprint1_Planning.mp4)
@@ -233,12 +232,12 @@ Agent Mesh follows an end-to-end modular-monolith pipeline:
 
 ## Diagrams
 - Architecture write-up: [docs/architecture.md](https://github.com/htmw/F2026-T2-Phoenix/blob/main/docs/architecture.md)
-- [Architecture Diagram](https://github.com/Soumen2581/Capstone-Project/blob/master/docs/wiki/diagrams/architecture-diagram.png)
-- [Sequence Diagram](https://github.com/Soumen2581/Capstone-Project/blob/master/docs/wiki/diagrams/sequence-diagram.png)
-- [Context Diagram](https://github.com/Soumen2581/Capstone-Project/blob/master/docs/wiki/diagrams/context-diagram.png)
-- [ER Diagram](https://github.com/Soumen2581/Capstone-Project/blob/master/docs/wiki/diagrams/er-diagram.png)
-- [State Diagram](https://github.com/Soumen2581/Capstone-Project/blob/master/docs/wiki/diagrams/state-diagram.png)
-- [Class Diagram](https://github.com/Soumen2581/Capstone-Project/blob/master/docs/wiki/diagrams/class-diagram.png)
+- [Architecture Diagram](https://github.com/F2026-T2-Phoenix/docs/wiki/diagrams/architecture-diagram.png)
+- [Sequence Diagram](https://github.com/F2026-T2-Phoenix/docs/wiki/diagrams/sequence-diagram.png)
+- [Context Diagram](https://github.com/F2026-T2-Phoenix/docs/wiki/diagrams/context-diagram.png)
+- [ER Diagram](https://github.com/F2026-T2-Phoenix/docs/wiki/diagrams/er-diagram.png)
+- [State Diagram](https://github.com/F2026-T2-Phoenix/docs/wiki/diagrams/state-diagram.png)
+- [Class Diagram](https://github.com/F2026-T2-Phoenix/docs/wiki/diagrams/class-diagram.png)
 
 ## Additional Project Artifacts
 
@@ -246,22 +245,22 @@ Agent Mesh follows an end-to-end modular-monolith pipeline:
 
 From Sprint 0 — *Who we're building Agent Mesh for*:
 
-- [Persona 1: Priya, Software Engineering Lead (PDF)](https://github.com/Soumen2581/Capstone-Project/blob/master/docs/wiki/personas/persona-priya.pdf)
-- [Persona 2: Daniel, Data Analyst (PDF)](https://github.com/Soumen2581/Capstone-Project/blob/master/docs/wiki/personas/persona-daniel.pdf)
-- [Persona 3: Aisha, Technical Product Manager (PDF)](https://github.com/Soumen2581/Capstone-Project/blob/master/docs/wiki/personas/persona-aisha.pdf)
+- [Persona 1: Priya, Software Engineering Lead (PDF)](https://github.com/F2026-T2-Phoenix/docs/wiki/personas/persona-priya.pdf)
+- [Persona 2: Daniel, Data Analyst (PDF)](https://github.com/F2026-T2-Phoenix/docs/wiki/personas/persona-daniel.pdf)
+- [Persona 3: Aisha, Technical Product Manager (PDF)](https://github.com/F2026-T2-Phoenix/docs/wiki/personas/persona-aisha.pdf)
 
 ### Product User Stories and Acceptance Criteria
-- [View User Stories & Acceptance Criteria as PDF](https://github.com/Soumen2581/Capstone-Project/blob/master/docs/agile/user-stories/AgentMesh_UserStories.pdf) | [Download as Excel Workbook](https://github.com/Soumen2581/Capstone-Project/raw/master/docs/agile/user-stories/AgentMesh_UserStories.xlsx)
+- [View User Stories & Acceptance Criteria as PDF](https://github.com/F2026-T2-Phoenix/docs/docs/agile/user-stories/AgentMesh_UserStories.pdf) | [Download as Excel Workbook](https://github.com/F2026-T2-Phoenix/docs/docs/agile/user-stories/AgentMesh_UserStories.xlsx)
 
 ### User Stories and Acceptance Criteria (Sprint-wise)
 
 #### Sprint 1
-- [View Sprint 1 User Stories as PDF](https://github.com/Soumen2581/Capstone-Project/blob/master/docs/agile/user-stories/AgentMesh_Sprint1_UserStories.pdf) | [Download as Excel Workbook](https://github.com/Soumen2581/Capstone-Project/raw/master/docs/agile/user-stories/AgentMesh_Sprint1_UserStories.xlsx)
+- [View Sprint 1 User Stories as PDF](https://github.com/F2026-T2-Phoenix/docs/agile/user-stories/AgentMesh_Sprint1_UserStories.pdf) | [Download as Excel Workbook](https://github.com/F2026-T2-Phoenix/docs/agile/user-stories/AgentMesh_Sprint1_UserStories.xlsx)
 
 ### Application Test Cases
 
 #### Sprint 1
-- [View Test Cases as PDF](https://github.com/Soumen2581/Capstone-Project/blob/master/docs/agile/test-cases/AgentMesh_Sprint1_TestCases.pdf) | [Download as Excel Workbook](https://github.com/Soumen2581/Capstone-Project/raw/master/docs/agile/test-cases/AgentMesh_Sprint1_TestCases.xlsx)
+- [View Test Cases as PDF](https://github.com/F2026-T2-Phoenix/docs/agile/test-cases/AgentMesh_Sprint1_TestCases.pdf) | [Download as Excel Workbook](https://github.com/F2026-T2-Phoenix/docs/agile/test-cases/AgentMesh_Sprint1_TestCases.xlsx)
 
 ## Source Code (Sprint 0)
 
