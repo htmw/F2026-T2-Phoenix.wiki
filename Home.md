@@ -233,11 +233,11 @@ Agent Mesh follows an end-to-end modular-monolith pipeline:
 ## Diagrams
 - Architecture write-up: [docs/architecture.md](https://github.com/htmw/F2026-T2-Phoenix/blob/main/docs/architecture.md)
 - [Architecture Diagram](https://github.com/htmw/F2026-T2-Phoenix/blob/main/docs/wiki/diagrams/architecture-diagram.png)
-- [Sequence Diagram](https://github.com/F2026-T2-Phoenix/blob/main/docs/wiki/diagrams/sequence-diagram.png)
-- [Context Diagram](https://github.com/F2026-T2-Phoenix/blob/main/docs/wiki/diagrams/context-diagram.png)
-- [ER Diagram](https://github.com/F2026-T2-Phoenix/docs/wiki/diagrams/er-diagram.png)
-- [State Diagram](https://github.com/F2026-T2-Phoenix/blob/main/docs/wiki/diagrams/state-diagram.png)
-- [Class Diagram](https://github.com/F2026-T2-Phoenix/blob/main/docs/wiki/diagrams/class-diagram.png)
+- [Sequence Diagram](https://github.com/htmw/F2026-T2-Phoenix/blob/main/docs/wiki/diagrams/sequence-diagram.png)
+- [Context Diagram](https://github.com/htmw/F2026-T2-Phoenix/blob/main/docs/wiki/diagrams/context-diagram.png)
+- [ER Diagram](https://github.com/htmw/F2026-T2-Phoenix/docs/wiki/diagrams/er-diagram.png)
+- [State Diagram](https://github.com/htmw/F2026-T2-Phoenix/blob/main/docs/wiki/diagrams/state-diagram.png)
+- [Class Diagram](https://github.com/htmw/F2026-T2-Phoenix/blob/main/docs/wiki/diagrams/class-diagram.png)
 
 ## Additional Project Artifacts
 
