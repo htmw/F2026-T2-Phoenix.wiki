@@ -50,7 +50,7 @@ Improved **consistency**, **scalability**, and reduced **wasted spend** through 
       <img src="https://github.com/Soumen2581/Capstone-Project/raw/master/docs/wiki/team/dhwani-dobariya.jpg" width="200" height="250" alt="Dhwani Dobariya" /><br/>
       <b>Dhwani Dobariya</b><br/>
       (<a href="https://github.com/DhwaniDobariya">DhwaniDobariya</a>)<br/>
-      Team Leader / Frontend Engineer<br/>
+      Team Leader / Product Owner<br/>
       <a href="mailto:dd46109n@pace.edu">dd46109n@pace.edu</a>
     </td>
   </tr>
@@ -59,14 +59,14 @@ Improved **consistency**, **scalability**, and reduced **wasted spend** through 
       <img src="https://github.com/Soumen2581/Capstone-Project/raw/master/docs/wiki/team/aniruddha-rath.jpg" width="200" height="250" alt="Aniruddha Rath" /><br/>
       <b>Aniruddha Rath</b><br/>
       (<a href="https://github.com/AniRath020697">AniRath020697</a>)<br/>
-      Frontend Engineer<br/>
+      Backend Engineer<br/>
       <a href="mailto:ar35067n@pace.edu">ar35067n@pace.edu</a>
     </td>
     <td align="center" width="33%">
       <img src="https://github.com/Soumen2581/Capstone-Project/raw/master/docs/wiki/team/puneet-tulsiani.jpg" width="200" height="250" alt="Puneet Tulsiani" /><br/>
       <b>Puneet Tulsiani</b><br/>
       (<a href="https://github.com/puneett12">puneett12</a>)<br/>
-      Backend Engineer<br/>
+      Frontend Engineer<br/>
       <a href="mailto:pt00057n@pace.edu">pt00057n@pace.edu</a>
     </td>
     <td align="center" width="33%">
@@ -82,21 +82,21 @@ Improved **consistency**, **scalability**, and reduced **wasted spend** through 
       <img src="https://github.com/Soumen2581/Capstone-Project/raw/master/docs/wiki/team/sutej-kulkarni.jpg" width="200" height="250" alt="Sutej Kulkarni" /><br/>
       <b>Sutej Kulkarni</b><br/>
       (<a href="https://github.com/Sutej12">Sutej12</a>)<br/>
-      A.I. Engineer<br/>
+      DevOps / Infrastructure Engineer<br/>
       <a href="mailto:sk85676n@pace.edu">sk85676n@pace.edu</a>
     </td>
     <td align="center" width="33%">
       <img src="https://github.com/Soumen2581/Capstone-Project/raw/master/docs/wiki/team/gurjot-singh.jpg" width="200" height="250" alt="Gurjot Singh" /><br/>
       <b>Gurjot Singh</b><br/>
       (<a href="https://github.com/gurjotsingh01">gurjotsingh01</a>)<br/>
-      QA / Scrum Master<br/>
+      QA / Test Engineer<br/>
       <a href="mailto:gs37994n@pace.edu">gs37994n@pace.edu</a>
     </td>
     <td align="center" width="33%">
       <img src="https://github.com/Soumen2581/Capstone-Project/raw/master/docs/wiki/team/om-jadhav.jpg" width="200" height="250" alt="Om Jadhav" /><br/>
       <b>Om Jadhav</b><br/>
       (<a href="https://github.com/jadhavom37">jadhavom37</a>)<br/>
-      Full Stack Engineer<br/>
+      Documentation & Agile Lead<br/>
       <a href="mailto:oj82545n@pace.edu">oj82545n@pace.edu</a>
     </td>
   </tr>
@@ -194,7 +194,7 @@ Agent Mesh follows an end-to-end modular-monolith pipeline:
 
 ---
 
-# Course Deliverables — Sprint 0
+# Course Deliverables
 
 ## Presentations (Sprint Reviews)
 
@@ -204,26 +204,49 @@ Agent Mesh follows an end-to-end modular-monolith pipeline:
 - [Deliverable presentation slide as PowerPoint](https://github.com/htmw/F2026-T2-Phoenix/blob/main/docs/sprints/AgentMesh_Sprint0_Presentation_final.pptx)
 - [Deliverable presentation slide as PDF](https://github.com/htmw/F2026-T2-Phoenix/blob/main/docs/sprints/AgentMesh_Sprint0_Presentation_final.pdf)
 
+### Sprint 1
+#### Sprint 1 Presentation Video
+- [Watch Sprint 1 Presentation Video](https://www.youtube.com/watch?v=NQy178euy0E)
+- [Download Sprint 1 Presentation Video](https://github.com/Soumen2581/Capstone-Project/releases/download/sprint-1/AgentMesh_Sprint1_Presentation.mp4)
+1a. [View Sprint 1 Presentation Slides as PDF](https://github.com/htmw/F2026-T2-Phoenix/blob/main/docs/sprints/AgentMesh_Sprint1_Presentation.pdf)
+1b. [Download Sprint 1 Presentation Slides as PowerPoint](https://github.com/htmw/F2026-T2-Phoenix/blob/main/docs/sprints/AgentMesh_Sprint1_Presentation.pptx)
+#### Live Demo
+1d. [Watch Sprint 1 Demo](https://www.youtube.com/watch?v=Dd_9gl4ELgk) | [Download Sprint 1 Demo (mp4)](https://github.com/htmw/F2026-T2-Phoenix/raw/main/docs/sprints/AgentMesh_Sprint1_Demo.mp4)
+1e. [Sprint 1 Front-End Source Code](https://github.com/Soumen2581/Capstone-Project/tree/master/frontend) | [Sprint 1 Back-End Source Code](https://github.com/Soumen2581/Capstone-Project/tree/master/backend)
+
 ## Sprint Burndown Charts and Completed Tasks
 
 ### Sprint 0
 - Team Working Agreement (signed PDF): [Teamwork_Agreement_Team2_Phoenix.pdf](https://github.com/htmw/F2026-T2-Phoenix/blob/main/docs/agile/Teamwork_Agreement_Team2_Phoenix.pdf)
-- Completed tasks (SCRUM board):
+- [Sprint 0 Completed Tasks](https://github.com/htmw/F2026-T2-Phoenix/blob/main/docs/wiki/sprints/sprint-0-completed-tasks.jpg) (SCRUM board)
 
-<p align="center">
-  <img src="https://github.com/htmw/F2026-T2-Phoenix/raw/main/docs/wiki/sprints/sprint-0-completed-tasks.jpg" alt="Sprint 0 completed tasks — SCRUM-1 through SCRUM-15" width="900" />
-</p>
+### Sprint 1
+- [Sprint 1 Burndown Chart](https://github.com/Soumen2581/Capstone-Project/blob/master/docs/wiki/sprints/sprint-1-burndown.png) | [Sprint 1 Completed Tasks](https://github.com/Soumen2581/Capstone-Project/blob/master/docs/wiki/sprints/sprint-1-completed-tasks.png) (SCRUM board)
+
+## Sprint Planning
+
+### Sprint 1
+1. [Watch Sprint 1 Planning Video](https://www.youtube.com/watch?v=9tktC_Bq3pc) | [Download mp4 File](https://github.com/Soumen2581/Capstone-Project/releases/download/sprint-1/AgentMesh_Sprint1_Planning.mp4)
 
 ## Retrospectives
 
 ### Sprint 0
 0a. [Watch Sprint 0 Retrospective Video](https://www.youtube.com/watch?v=OkWZ0Ngln0w) | [Click here to download mp4 File](https://github.com/htmw/F2026-T2-Phoenix/blob/main/docs/sprints/AgentMesh_Sprint0_Retrospective.mp4)
 
+### Sprint 1
+1. [Watch Sprint 1 Retrospective Video](https://www.youtube.com/watch?v=xaOZLz6WfMU) | [Download mp4 File](https://github.com/Soumen2581/Capstone-Project/releases/download/sprint-1/AgentMesh_Sprint1_Retrospective.mp4)
+
 ## Team Working Agreement
 [Team Working Agreement as PDF](https://github.com/htmw/F2026-T2-Phoenix/blob/main/docs/agile/Teamwork_Agreement_Team2_Phoenix.pdf) | [Team Working Agreement (markdown)](https://github.com/htmw/F2026-T2-Phoenix/blob/main/docs/agile/team-working-agreement.md)
 
 ## Diagrams
 - Architecture write-up: [docs/architecture.md](https://github.com/htmw/F2026-T2-Phoenix/blob/main/docs/architecture.md)
+- [Architecture Diagram](https://github.com/Soumen2581/Capstone-Project/blob/master/docs/wiki/diagrams/architecture-diagram.png)
+- [Sequence Diagram](https://github.com/Soumen2581/Capstone-Project/blob/master/docs/wiki/diagrams/sequence-diagram.png)
+- [Context Diagram](https://github.com/Soumen2581/Capstone-Project/blob/master/docs/wiki/diagrams/context-diagram.png)
+- [ER Diagram](https://github.com/Soumen2581/Capstone-Project/blob/master/docs/wiki/diagrams/er-diagram.png)
+- [State Diagram](https://github.com/Soumen2581/Capstone-Project/blob/master/docs/wiki/diagrams/state-diagram.png)
+- [Class Diagram](https://github.com/Soumen2581/Capstone-Project/blob/master/docs/wiki/diagrams/class-diagram.png)
 
 ## Additional Project Artifacts
 
@@ -231,28 +254,22 @@ Agent Mesh follows an end-to-end modular-monolith pipeline:
 
 From Sprint 0 — *Who we're building Agent Mesh for*:
 
-<table>
-  <tr>
-    <td align="center" width="33%">
-      <img src="https://github.com/Soumen2581/Capstone-Project/raw/master/docs/wiki/personas/persona-priya.jpg" width="200" height="260" alt="Priya, Software Engineering Lead" /><br/>
-      <b>Priya — Software Engineering Lead</b><br/>
-      <b>Goal:</b> A single pipeline that runs security review, code fixes, and tests automatically before merge.<br/>
-      <b>Frustration:</b> Manually chaining separate AI tools for security, coding, and testing is slow and error-prone.
-    </td>
-    <td align="center" width="33%">
-      <img src="https://github.com/Soumen2581/Capstone-Project/raw/master/docs/wiki/personas/persona-daniel.jpg" width="200" height="260" alt="Daniel, Data Analyst" /><br/>
-      <b>Daniel — Data Analyst</b><br/>
-      <b>Goal:</b> Multi-step analysis — cleaning, analysis, and reporting — done from one plain-language request.<br/>
-      <b>Frustration:</b> General chat models lose track of steps and can't hand structured data cleanly between stages.
-    </td>
-    <td align="center" width="33%">
-      <img src="https://github.com/Soumen2581/Capstone-Project/raw/master/docs/wiki/personas/persona-aisha.jpg" width="200" height="260" alt="Aisha, Technical Product Manager" /><br/>
-      <b>Aisha — Technical Product Manager</b><br/>
-      <b>Goal:</b> Visibility into which AI capability ran, why, and what it cost, for every workflow.<br/>
-      <b>Frustration:</b> Black-box chatbot answers make it impossible to audit cost, latency, or decision quality.
-    </td>
-  </tr>
-</table>
+- [Persona 1: Priya, Software Engineering Lead (PDF)](https://github.com/Soumen2581/Capstone-Project/blob/master/docs/wiki/personas/persona-priya.pdf)
+- [Persona 2: Daniel, Data Analyst (PDF)](https://github.com/Soumen2581/Capstone-Project/blob/master/docs/wiki/personas/persona-daniel.pdf)
+- [Persona 3: Aisha, Technical Product Manager (PDF)](https://github.com/Soumen2581/Capstone-Project/blob/master/docs/wiki/personas/persona-aisha.pdf)
+
+### Product User Stories and Acceptance Criteria
+- [View User Stories & Acceptance Criteria as PDF](https://github.com/Soumen2581/Capstone-Project/blob/master/docs/agile/user-stories/AgentMesh_UserStories.pdf) | [Download as Excel Workbook](https://github.com/Soumen2581/Capstone-Project/raw/master/docs/agile/user-stories/AgentMesh_UserStories.xlsx)
+
+### User Stories and Acceptance Criteria (Sprint-wise)
+
+#### Sprint 1
+- [View Sprint 1 User Stories as PDF](https://github.com/Soumen2581/Capstone-Project/blob/master/docs/agile/user-stories/AgentMesh_Sprint1_UserStories.pdf) | [Download as Excel Workbook](https://github.com/Soumen2581/Capstone-Project/raw/master/docs/agile/user-stories/AgentMesh_Sprint1_UserStories.xlsx)
+
+### Application Test Cases
+
+#### Sprint 1
+- [View Test Cases as PDF](https://github.com/Soumen2581/Capstone-Project/blob/master/docs/agile/test-cases/AgentMesh_Sprint1_TestCases.pdf) | [Download as Excel Workbook](https://github.com/Soumen2581/Capstone-Project/raw/master/docs/agile/test-cases/AgentMesh_Sprint1_TestCases.xlsx)
 
 ## Source Code (Sprint 0)
 
