@@ -272,7 +272,6 @@ From Sprint 0 — *Who we're building Agent Mesh for*:
 
 ### Product User Stories and Acceptance Criteria
 - [View User Stories & Acceptance Criteria as PDF](https://github.com/htmw/F2026-T2-Phoenix/blob/main/docs/agile/user-stories/AgentMesh_UserStories.pdf) | [Download as Excel Workbook](https://github.com/htmw/F2026-T2-Phoenix/raw/main/docs/agile/user-stories/AgentMesh_UserStories.xlsx)
-- [User Stories v2 (PDF)](https://github.com/htmw/F2026-T2-Phoenix/blob/main/docs/agile/user-stories/AgentMesh_UserStories_v2.pdf) | [Excel](https://github.com/htmw/F2026-T2-Phoenix/raw/main/docs/agile/user-stories/AgentMesh_UserStories_v2.xlsx)
 
 ### User Stories and Acceptance Criteria (Sprint-wise)
 
