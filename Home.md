@@ -228,13 +228,10 @@ Agent Mesh follows an end-to-end modular-monolith pipeline (verified through Spr
 
 ### Sprint 1
 #### Sprint 1 Presentation Video
-- [Watch Sprint 1 Presentation Video](https://www.youtube.com/watch?v=NQy178euy0E)
-- [Download Sprint 1 Presentation Video](https://github.com/htmw/F2026-T2-Phoenix/releases/download/sprint-1/AgentMesh_Sprint1_Presentation.mp4)
-1a. [View Sprint 1 Presentation Slides as PDF](https://github.com/htmw/F2026-T2-Phoenix/blob/main/docs/sprints/AgentMesh_Sprint1_Presentation.pdf)
-1b. [Download Sprint 1 Presentation Slides as PowerPoint](https://github.com/htmw/F2026-T2-Phoenix/blob/main/docs/sprints/AgentMesh_Sprint1_Presentation.pptx)
-#### Live Demo
-1d. [Watch Sprint 1 Demo](https://www.youtube.com/watch?v=Dd_9gl4ELgk) | [Download Sprint 1 Demo (mp4)](https://github.com/htmw/F2026-T2-Phoenix/raw/main/docs/sprints/AgentMesh_Sprint1_Demo.mp4)
-1e. [Sprint 1 Front-End Source Code](https://github.com/htmw/F2026-T2-Phoenix/tree/main/frontend) | [Sprint 1 Back-End Source Code](https://github.com/htmw/F2026-T2-Phoenix/tree/main/backend)
+- [Watch Sprint 1 Presentation Video](https://www.youtube.com/watch?v=NQy178euy0E) | [Download Sprint 1 Presentation Video](https://github.com/htmw/F2026-T2-Phoenix/releases/download/sprint-1/AgentMesh_Sprint1_Presentation.mp4)
+- [View Sprint 1 Presentation Slides as PDF](https://github.com/htmw/F2026-T2-Phoenix/blob/main/docs/sprints/AgentMesh_Sprint1_Presentation.pdf) | [Download Sprint 1 Presentation Slides as PowerPoint](https://github.com/htmw/F2026-T2-Phoenix/blob/main/docs/sprints/AgentMesh_Sprint1_Presentation.pptx)
+- [Watch Sprint 1 Demo](https://www.youtube.com/watch?v=Dd_9gl4ELgk) | [Download Sprint 1 Demo (mp4)](https://github.com/htmw/F2026-T2-Phoenix/raw/main/docs/sprints/AgentMesh_Sprint1_Demo.mp4)
+- [Sprint 1 Front-End Source Code](https://github.com/htmw/F2026-T2-Phoenix/tree/main/frontend) | [Sprint 1 Back-End Source Code](https://github.com/htmw/F2026-T2-Phoenix/tree/main/backend)
 
 ### Sprint 2
 #### Sprint 2 Presentation Video
