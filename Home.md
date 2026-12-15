@@ -6,7 +6,7 @@
   <b>From one brief to a coordinated specialist team — select, route, execute, synthesise.</b><br/>
   <i>AI-assisted multi-agent orchestration with explainable workflows and shareable results.</i><br/>
   <br/>
-  <b>Team 2 — Phoenix</b> · Final submission repository: <a href="https://github.com/htmw/F2026-T2-Phoenix">htmw/F2026-T2-Phoenix</a>
+  <b>Team 2 — Phoenix</b> · 
 </div>
 
 <br/>
