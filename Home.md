@@ -6,7 +6,7 @@
   <b>From one brief to a coordinated specialist team — select, route, execute, synthesise.</b><br/>
   <i>AI-assisted multi-agent orchestration with explainable workflows and shareable results.</i><br/>
   <br/>
-  <b>Team 2 — Phoenix</b> 
+  <b>Team 2 — Phoenix</b> · Final submission repository: <a href="https://github.com/htmw/F2026-T2-Phoenix">htmw/F2026-T2-Phoenix</a>
 </div>
 
 <br/>
@@ -42,7 +42,7 @@ Improved **consistency**, **scalability**, and reduced **wasted spend** through 
       <img src="https://github.com/htmw/F2026-T2-Phoenix/raw/main/docs/wiki/team/dhwani-dobariya.jpg" width="200" height="250" alt="Dhwani Dobariya" /><br/>
       <b>Dhwani Dobariya</b><br/>
       (<a href="https://github.com/DhwaniDobariya">DhwaniDobariya</a>)<br/>
-      Team Leader / Frontend Engineer<br/>
+      Team Leader / Product Owner<br/>
       <a href="mailto:dd46109n@pace.edu">dd46109n@pace.edu</a>
     </td>
   </tr>
@@ -51,14 +51,14 @@ Improved **consistency**, **scalability**, and reduced **wasted spend** through 
       <img src="https://github.com/htmw/F2026-T2-Phoenix/raw/main/docs/wiki/team/aniruddha-rath.jpg" width="200" height="250" alt="Aniruddha Rath" /><br/>
       <b>Aniruddha Rath</b><br/>
       (<a href="https://github.com/AniRath020697">AniRath020697</a>)<br/>
-      Frontend Engineer<br/>
+      Backend Engineer<br/>
       <a href="mailto:ar35067n@pace.edu">ar35067n@pace.edu</a>
     </td>
     <td align="center" width="33%">
       <img src="https://github.com/htmw/F2026-T2-Phoenix/raw/main/docs/wiki/team/puneet-tulsiani.jpg" width="200" height="250" alt="Puneet Tulsiani" /><br/>
       <b>Puneet Tulsiani</b><br/>
       (<a href="https://github.com/puneett12">puneett12</a>)<br/>
-      Backend Engineer<br/>
+      Frontend Engineer<br/>
       <a href="mailto:pt00057n@pace.edu">pt00057n@pace.edu</a>
     </td>
     <td align="center" width="33%">
@@ -74,21 +74,21 @@ Improved **consistency**, **scalability**, and reduced **wasted spend** through 
       <img src="https://github.com/htmw/F2026-T2-Phoenix/raw/main/docs/wiki/team/sutej-kulkarni.jpg" width="200" height="250" alt="Sutej Kulkarni" /><br/>
       <b>Sutej Kulkarni</b><br/>
       (<a href="https://github.com/Sutej12">Sutej12</a>)<br/>
-      A.I. Engineer<br/>
+      DevOps / Infrastructure Engineer<br/>
       <a href="mailto:sk85676n@pace.edu">sk85676n@pace.edu</a>
     </td>
     <td align="center" width="33%">
       <img src="https://github.com/htmw/F2026-T2-Phoenix/raw/main/docs/wiki/team/gurjot-singh.jpg" width="200" height="250" alt="Gurjot Singh" /><br/>
       <b>Gurjot Singh</b><br/>
       (<a href="https://github.com/gurjotsingh01">gurjotsingh01</a>)<br/>
-      QA / Scrum Master<br/>
+      QA / Test Engineer<br/>
       <a href="mailto:gs37994n@pace.edu">gs37994n@pace.edu</a>
     </td>
     <td align="center" width="33%">
       <img src="https://github.com/htmw/F2026-T2-Phoenix/raw/main/docs/wiki/team/om-jadhav.jpg" width="200" height="250" alt="Om Jadhav" /><br/>
       <b>Om Jadhav</b><br/>
       (<a href="https://github.com/jadhavom37">jadhavom37</a>)<br/>
-      Full Stack Engineer<br/>
+      Documentation & Agile Lead<br/>
       <a href="mailto:oj82545n@pace.edu">oj82545n@pace.edu</a>
     </td>
   </tr>
@@ -227,48 +227,77 @@ Agent Mesh follows an end-to-end modular-monolith pipeline (verified through Spr
 - [Deliverable presentation slide as PDF](https://github.com/htmw/F2026-T2-Phoenix/blob/main/docs/sprints/AgentMesh_Sprint0_Presentation_final.pdf)
 
 ### Sprint 1
-
-- [Watch Sprint 1 Presentation Video](https://www.youtube.com/watch?v=NQy178euy0E) | [Download Sprint 1 Presentation Video](https://github.com/htmw/F2026-T2-Phoenix/releases/download/sprint-1/AgentMesh_Sprint1_Presentation.mp4)
-- [View Sprint 1 Presentation Slides as PDF](https://github.com/htmw/F2026-T2-Phoenix/blob/main/docs/sprints/AgentMesh_Sprint1_Presentation.pdf) | [Download Sprint 1 Presentation Slides as PowerPoint](https://github.com/htmw/F2026-T2-Phoenix/blob/main/docs/sprints/AgentMesh_Sprint1_Presentation.pptx)
-- [Watch Sprint 1 Demo](https://www.youtube.com/watch?v=Dd_9gl4ELgk) | [Download Sprint 1 Demo (mp4)](https://github.com/htmw/F2026-T2-Phoenix/raw/main/docs/sprints/AgentMesh_Sprint1_Demo.mp4)
-- [Sprint 1 Front-End Source Code](https://github.com/htmw/F2026-T2-Phoenix/tree/main/frontend) | [Sprint 1 Back-End Source Code](https://github.com/htmw/F2026-T2-Phoenix/tree/main/backend)
+#### Sprint 1 Presentation Video
+- [Watch Sprint 1 Presentation Video](https://www.youtube.com/watch?v=NQy178euy0E)
+- [Download Sprint 1 Presentation Video](https://github.com/htmw/F2026-T2-Phoenix/releases/download/sprint-1/AgentMesh_Sprint1_Presentation.mp4)
+1a. [View Sprint 1 Presentation Slides as PDF](https://github.com/htmw/F2026-T2-Phoenix/blob/main/docs/sprints/AgentMesh_Sprint1_Presentation.pdf)
+1b. [Download Sprint 1 Presentation Slides as PowerPoint](https://github.com/htmw/F2026-T2-Phoenix/blob/main/docs/sprints/AgentMesh_Sprint1_Presentation.pptx)
+#### Live Demo
+1d. [Watch Sprint 1 Demo](https://www.youtube.com/watch?v=Dd_9gl4ELgk) | [Download Sprint 1 Demo (mp4)](https://github.com/htmw/F2026-T2-Phoenix/raw/main/docs/sprints/AgentMesh_Sprint1_Demo.mp4)
+1e. [Sprint 1 Front-End Source Code](https://github.com/htmw/F2026-T2-Phoenix/tree/main/frontend) | [Sprint 1 Back-End Source Code](https://github.com/htmw/F2026-T2-Phoenix/tree/main/backend)
 
 ### Sprint 2
-
-- [Watch Sprint 2 Presentation Video](https://www.youtube.com/watch?v=QPmhcV6kkbc) | [Download Sprint 2 Presentation Video](https://github.com/htmw/F2026-T2-Phoenix/releases/download/sprint-2/AgentMesh_Sprint2_Presentation.mp4)
-- [View Sprint 2 Presentation Slides as PDF](https://github.com/htmw/F2026-T2-Phoenix/blob/main/docs/sprints/AgentMesh_Sprint2_Presentation.pdf) | [Download Sprint 2 Presentation Slides as PowerPoint](https://github.com/htmw/F2026-T2-Phoenix/blob/main/docs/sprints/AgentMesh_Sprint2_Presentation.pptx)
-- [Watch Sprint 2 Demo](https://www.youtube.com/watch?v=73D30fI-xio) | [Download Sprint 2 Demo (mp4)](https://github.com/htmw/F2026-T2-Phoenix/raw/main/docs/sprints/AgentMesh_Sprint2_Demo.mp4)
-- [Sprint 2 Front-End Source Code](https://github.com/htmw/F2026-T2-Phoenix/tree/main/frontend) | [Sprint 2 Back-End Source Code](https://github.com/htmw/F2026-T2-Phoenix/tree/main/backend)
+#### Sprint 2 Presentation Video
+- [Watch Sprint 2 Presentation Video](https://www.youtube.com/watch?v=QPmhcV6kkbc)
+- [Download Sprint 2 Presentation Video](https://github.com/htmw/F2026-T2-Phoenix/releases/download/sprint-2/AgentMesh_Sprint2_Presentation.mp4)
+2a. [View Sprint 2 Presentation Slides as PDF](https://github.com/htmw/F2026-T2-Phoenix/blob/main/docs/sprints/AgentMesh_Sprint2_Presentation.pdf)
+2b. [Download Sprint 2 Presentation Slides as PowerPoint](https://github.com/htmw/F2026-T2-Phoenix/blob/main/docs/sprints/AgentMesh_Sprint2_Presentation.pptx)
+#### Live Demo
+2d. [Watch Sprint 2 Demo](https://www.youtube.com/watch?v=73D30fI-xio) | [Download Sprint 2 Demo (mp4)](https://github.com/htmw/F2026-T2-Phoenix/raw/main/docs/sprints/AgentMesh_Sprint2_Demo.mp4)
+2e. [Sprint 2 Front-End Source Code](https://github.com/htmw/F2026-T2-Phoenix/tree/main/frontend) | [Sprint 2 Back-End Source Code](https://github.com/htmw/F2026-T2-Phoenix/tree/main/backend)
 
 ### Sprint 3
 
-- [Watch Sprint 3 Presentation Video](https://www.youtube.com/watch?v=vO3v7fNLRxo) | [Download Sprint 3 Presentation Video](https://github.com/htmw/F2026-T2-Phoenix/raw/main/docs/sprints/AgentMesh_Sprint3_Presentation.mp4)
-- [View Sprint 3 Presentation Slides as PDF](https://github.com/htmw/F2026-T2-Phoenix/blob/main/docs/sprints/AgentMesh_Sprint3_Presentation.pdf) | [Download Sprint 3 Presentation Slides as PowerPoint](https://github.com/htmw/F2026-T2-Phoenix/blob/main/docs/sprints/AgentMesh_Sprint3_Presentation.pptx)
-- [Watch Sprint 3 Demo](https://www.youtube.com/watch?v=rjkhmR2De0c) | [Download Sprint 3 Demo (mp4)](https://github.com/htmw/F2026-T2-Phoenix/raw/main/docs/sprints/AgentMesh_Sprint3_LiveDemo.mp4)
-- [Front-End Source Code](https://github.com/htmw/F2026-T2-Phoenix/tree/main/frontend) | [Back-End Source Code](https://github.com/htmw/F2026-T2-Phoenix/tree/main/backend)
+#### Sprint 3 Presentation Video
+- [Watch Sprint 3 Presentation Video](https://www.youtube.com/watch?v=vO3v7fNLRxo)
+- [Download Sprint 3 Presentation Video](https://github.com/htmw/F2026-T2-Phoenix/raw/main/docs/sprints/AgentMesh_Sprint3_Presentation.mp4)
+3a. [View Sprint 3 Presentation Slides as PDF](https://github.com/htmw/F2026-T2-Phoenix/blob/main/docs/sprints/AgentMesh_Sprint3_Presentation.pdf)
+3b. [Download Sprint 3 Presentation Slides as PowerPoint](https://github.com/htmw/F2026-T2-Phoenix/blob/main/docs/sprints/AgentMesh_Sprint3_Presentation.pptx)
+#### Live Demo
+3d. [Watch Sprint 3 Demo](https://www.youtube.com/watch?v=rjkhmR2De0c) | [Download Sprint 3 Demo (mp4)](https://github.com/htmw/F2026-T2-Phoenix/raw/main/docs/sprints/AgentMesh_Sprint3_LiveDemo.mp4)
+3e. [Front-End Source Code](https://github.com/htmw/F2026-T2-Phoenix/tree/main/frontend) | [Back-End Source Code](https://github.com/htmw/F2026-T2-Phoenix/tree/main/backend)
 #### Status notes
 - Implementation notes: [SPRINT_3_STATUS.md](https://github.com/htmw/F2026-T2-Phoenix/blob/main/docs/SPRINT_3_STATUS.md) · [SPRINT_3_READINESS.md](https://github.com/htmw/F2026-T2-Phoenix/blob/main/docs/SPRINT_3_READINESS.md) · [SPRINT_3_IMPLEMENTATION_ROADMAP.md](https://github.com/htmw/F2026-T2-Phoenix/blob/main/docs/SPRINT_3_IMPLEMENTATION_ROADMAP.md)
 
 ## Sprint Burndown Charts and Completed Tasks
 
-- [Sprint 0 Completed Tasks](https://github.com/htmw/F2026-T2-Phoenix/blob/main/docs/wiki/sprints/sprint-0-completed-tasks.jpg)
-- [Sprint 1 Burndown Chart](https://github.com/htmw/F2026-T2-Phoenix/blob/main/docs/wiki/sprints/sprint-1-burndown.png) | [Sprint 1 Completed Tasks](https://github.com/htmw/F2026-T2-Phoenix/blob/main/docs/wiki/sprints/sprint-1-completed-tasks.png) 
-- [Sprint 2 Burndown Chart](https://github.com/htmw/F2026-T2-Phoenix/blob/main/docs/wiki/sprints/sprint-2-burndown.png) | [Sprint 2 Completed Tasks](https://github.com/htmw/F2026-T2-Phoenix/blob/main/docs/wiki/sprints/sprint-2-completed-tasks.png) 
-- [Sprint 3 Burndown Chart](https://github.com/htmw/F2026-T2-Phoenix/blob/main/docs/wiki/sprints/sprint-3-burndown.jpeg) | [Sprint 3 Completed Tasks](https://github.com/htmw/F2026-T2-Phoenix/blob/main/docs/wiki/sprints/sprint-3-completed-tasks.md) 
+### Sprint 0
+- Team Working Agreement (signed PDF): [Teamwork_Agreement_Team2_Phoenix.pdf](https://github.com/htmw/F2026-T2-Phoenix/blob/main/docs/agile/Teamwork_Agreement_Team2_Phoenix.pdf)
+- [Sprint 0 Completed Tasks](https://github.com/htmw/F2026-T2-Phoenix/blob/main/docs/wiki/sprints/sprint-0-completed-tasks.jpg) (SCRUM board)
+
+### Sprint 1
+- [Sprint 1 Burndown Chart](https://github.com/htmw/F2026-T2-Phoenix/blob/main/docs/wiki/sprints/sprint-1-burndown.png) | [Sprint 1 Completed Tasks](https://github.com/htmw/F2026-T2-Phoenix/blob/main/docs/wiki/sprints/sprint-1-completed-tasks.png) (SCRUM board)
+
+### Sprint 2
+- [Sprint 2 Burndown Chart](https://github.com/htmw/F2026-T2-Phoenix/blob/main/docs/wiki/sprints/sprint-2-burndown.png) | [Sprint 2 Completed Tasks](https://github.com/htmw/F2026-T2-Phoenix/blob/main/docs/wiki/sprints/sprint-2-completed-tasks.png) (SCRUM board)
+
+### Sprint 3
+- [Sprint 3 Burndown Chart](https://github.com/htmw/F2026-T2-Phoenix/blob/main/docs/wiki/sprints/sprint-3-burndown.jpeg) | [Sprint 3 Completed Tasks](https://github.com/htmw/F2026-T2-Phoenix/blob/main/docs/wiki/sprints/sprint-3-completed-tasks.md)
 
 ## Sprint Planning
 
+### Sprint 1
+1. [Watch Sprint 1 Planning Video](https://www.youtube.com/watch?v=9tktC_Bq3pc) | [Download mp4 File](https://github.com/htmw/F2026-T2-Phoenix/releases/download/sprint-1/AgentMesh_Sprint1_Planning.mp4)
 
-- [Watch Sprint 1 Planning Video](https://www.youtube.com/watch?v=9tktC_Bq3pc) | [Download mp4 File](https://github.com/htmw/F2026-T2-Phoenix/releases/download/sprint-1/AgentMesh_Sprint1_Planning.mp4)
-- [Watch Sprint 2 Planning Video](https://www.youtube.com/watch?v=xgsjFYFc9og) | [Download mp4 File](https://github.com/htmw/F2026-T2-Phoenix/releases/download/sprint-2/AgentMesh_Sprint2_Planning.mp4)
-- [Watch Sprint 3 Planning Video](https://www.youtube.com/watch?v=fv-39CC3rrE) | [Download mp4 File](https://github.com/htmw/F2026-T2-Phoenix/raw/main/docs/sprints/AgentMesh_Sprint3_Planning.mp4)
+### Sprint 2
+1. [Watch Sprint 2 Planning Video](https://www.youtube.com/watch?v=xgsjFYFc9og) | [Download mp4 File](https://github.com/htmw/F2026-T2-Phoenix/releases/download/sprint-2/AgentMesh_Sprint2_Planning.mp4)
+
+### Sprint 3
+1. [Watch Sprint 3 Planning Video](https://www.youtube.com/watch?v=fv-39CC3rrE) | [Download mp4 File](https://github.com/htmw/F2026-T2-Phoenix/raw/main/docs/sprints/AgentMesh_Sprint3_Planning.mp4)
 
 ## Retrospectives
 
-- [Watch Sprint 0 Retrospective Video](https://www.youtube.com/watch?v=OkWZ0Ngln0w) | [Download mp4](https://github.com/htmw/F2026-T2-Phoenix/blob/main/docs/sprints/AgentMesh_Sprint0_Retrospective.mp4)
-- [Watch Sprint 1 Retrospective Video](https://www.youtube.com/watch?v=xaOZLz6WfMU) | [Download mp4 File](https://github.com/htmw/F2026-T2-Phoenix/releases/download/sprint-1/AgentMesh_Sprint1_Retrospective.mp4)
-- [Watch Sprint 2 Retrospective Video](https://www.youtube.com/watch?v=twiKLbI92vU) | [Download mp4 File](https://github.com/htmw/F2026-T2-Phoenix/releases/download/sprint-2/AgentMesh_Sprint2_Retrospective.mp4)
-- [Watch Sprint 3 Retrospective Video](https://www.youtube.com/watch?v=zk4H4GMhN2Q) | [Download mp4 File](https://github.com/htmw/F2026-T2-Phoenix/raw/main/docs/sprints/AgentMesh_Sprint3_Retrospective.mp4)
+### Sprint 0
+0a. [Watch Sprint 0 Retrospective Video](https://www.youtube.com/watch?v=OkWZ0Ngln0w) | [Download mp4](https://github.com/htmw/F2026-T2-Phoenix/blob/main/docs/sprints/AgentMesh_Sprint0_Retrospective.mp4)
+
+### Sprint 1
+1. [Watch Sprint 1 Retrospective Video](https://www.youtube.com/watch?v=xaOZLz6WfMU) | [Download mp4 File](https://github.com/htmw/F2026-T2-Phoenix/releases/download/sprint-1/AgentMesh_Sprint1_Retrospective.mp4)
+
+### Sprint 2
+1. [Watch Sprint 2 Retrospective Video](https://www.youtube.com/watch?v=twiKLbI92vU) | [Download mp4 File](https://github.com/htmw/F2026-T2-Phoenix/releases/download/sprint-2/AgentMesh_Sprint2_Retrospective.mp4)
+
+### Sprint 3
+1. [Watch Sprint 3 Retrospective Video](https://www.youtube.com/watch?v=zk4H4GMhN2Q) | [Download mp4 File](https://github.com/htmw/F2026-T2-Phoenix/raw/main/docs/sprints/AgentMesh_Sprint3_Retrospective.mp4)
 
 ## Team Working Agreement
 [Team Working Agreement as PDF](https://github.com/htmw/F2026-T2-Phoenix/blob/main/docs/agile/Teamwork_Agreement_Team2_Phoenix.pdf) | [Team Working Agreement (markdown)](https://github.com/htmw/F2026-T2-Phoenix/blob/main/docs/agile/team-working-agreement.md)
@@ -318,11 +347,32 @@ From Sprint 0 — *Who we're building Agent Mesh for*:
 #### Sprint 3
 - [View Sprint 3 Test Cases as PDF](https://github.com/htmw/F2026-T2-Phoenix/blob/main/docs/agile/test-cases/AgentMesh_Sprint3_TestCases.pdf) | [Download as Excel Workbook](https://github.com/htmw/F2026-T2-Phoenix/raw/main/docs/agile/test-cases/AgentMesh_Sprint3_TestCases.xlsx)
 
+## Application Manuals
+
+### User Manual
+- [View User Manual as PDF](https://github.com/htmw/F2026-T2-Phoenix/blob/main/docs/wiki/AgentMesh_User_Manual.pdf)
+- [Download User Manual as Word Document](https://github.com/htmw/F2026-T2-Phoenix/raw/main/docs/wiki/AgentMesh_User_Manual.docx)
+
+### Deployment Manual
+- [View Deployment Manual as PDF](https://github.com/htmw/F2026-T2-Phoenix/blob/main/docs/wiki/AgentMesh_Deployment_Manual.pdf)
+- [Download Deployment Manual as Word Document](https://github.com/htmw/F2026-T2-Phoenix/raw/main/docs/wiki/AgentMesh_Deployment_Manual.docx)
+
+### API Documentation
+- [View API Documentation as PDF](https://github.com/htmw/F2026-T2-Phoenix/blob/main/docs/wiki/AgentMesh_API_Documentation.pdf)
+- [Download API Documentation as Word Document](https://github.com/htmw/F2026-T2-Phoenix/raw/main/docs/wiki/AgentMesh_API_Documentation.docx)
+
+### Agent Mesh Technical Paper
+- [View Technical Paper as PDF](https://github.com/htmw/F2026-T2-Phoenix/blob/main/docs/wiki/AgentMesh_Technical_Paper_IEEE.pdf)
+- [Download Technical Paper as Word Document](https://github.com/htmw/F2026-T2-Phoenix/raw/main/docs/wiki/AgentMesh_Technical_Paper_IEEE.docx)
+
 ## Source Code
 
 - [Frontend](https://github.com/htmw/F2026-T2-Phoenix/tree/main/frontend)
 - [Backend](https://github.com/htmw/F2026-T2-Phoenix/tree/main/backend)
 - [Docs / ADRs / Agile / Wiki](https://github.com/htmw/F2026-T2-Phoenix/tree/main/docs)
+- **Final submission repository:** [https://github.com/htmw/F2026-T2-Phoenix](https://github.com/htmw/F2026-T2-Phoenix)
+- Pending uploads tracker: [`MISSING_SUBMISSION_FILES.md`](https://github.com/htmw/F2026-T2-Phoenix/blob/main/MISSING_SUBMISSION_FILES.md)
+- Audit checklist: [`docs/AUDIT_CHECKLIST_SPRINT0-2.md`](https://github.com/htmw/F2026-T2-Phoenix/blob/main/docs/AUDIT_CHECKLIST_SPRINT0-2.md)
 
 ```bash
 git clone https://github.com/htmw/F2026-T2-Phoenix.git
@@ -337,4 +387,3 @@ docker compose up --build
 | http://localhost:3000/login | Sign in |
 | http://localhost:3000/office | Workspace |
 | http://localhost:8000/docs | API docs |
-
