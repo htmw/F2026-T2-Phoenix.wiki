@@ -78,7 +78,7 @@ Improved **consistency**, **scalability**, and reduced **wasted spend** through 
       <a href="mailto:sk85676n@pace.edu">sk85676n@pace.edu</a>
     </td>
     <td align="center" width="33%">
-      <img src="https://github.com/htmw/F2026-T2-Phoenix/raw/main/docs/wiki/team/gurjot-singh.jpg" width="200" height="400" alt="Gurjot Singh" /><br/>
+      <img src="https://github.com/htmw/F2026-T2-Phoenix/raw/main/docs/wiki/team/gurjot-singh.jpg" width="200" height="250" alt="Gurjot Singh" /><br/>
       <b>Gurjot Singh</b><br/>
       (<a href="https://github.com/gurjotsingh01">gurjotsingh01</a>)<br/>
       QA / Test Engineer<br/>
